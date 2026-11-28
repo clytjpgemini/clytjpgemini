@@ -2,7 +2,8 @@
 
 Zero-dependency, sub-500ms edge utilities and **x402 v2 (Base & Solana USDC)** APIs built for **AI Agents & Developers** on Cloudflare Workers.
 
-[![AI-Ready](https://llmsready.clytjpgemini.workers.dev/badge?domain=agentkit.clytjpgemini.workers.dev)](https://llmsready.clytjpgemini.workers.dev/?domain=agentkit.clytjpgemini.workers.dev)
+[![DomainCheck cloudflare.com](https://domaincheck.clytjpgemini.workers.dev/badge?domain=cloudflare.com)](https://domaincheck.clytjpgemini.workers.dev/?domain=cloudflare.com)
+[![AI-Ready antigravity.google](https://llmsready.clytjpgemini.workers.dev/badge?domain=antigravity.google)](https://llmsready.clytjpgemini.workers.dev/?domain=antigravity.google)
 [![x402 v2](https://img.shields.io/badge/x402-Base%20%26%20Solana%20USDC-16a34a)](https://agentkit.clytjpgemini.workers.dev/.well-known/x402)
 [![MCP Ready](https://img.shields.io/badge/MCP-Streamable%20HTTP-2563eb)](https://agentkit.clytjpgemini.workers.dev/mcp.json)
 
